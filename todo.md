@@ -16,3 +16,7 @@
 - [x] Design responsivo e visual atraente
 - [x] Conclusão e próximos passos
 - [x] Testes vitest para validação de funcionalidades
+
+## Bugs Corrigidos
+
+- [ ] Corrigir erro de WebSocket do Vite HMR

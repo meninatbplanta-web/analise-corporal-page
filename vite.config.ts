@@ -38,7 +38,12 @@ export default defineConfig({
     ],
     fs: {
       strict: true,
-      deny: ["**/.*"],
+      deny: ["**/..*"],
+    },
+    hmr: {
+      protocol: "wss",
+      host: "3000-ijo4syfbukqznssesk8gy-042035a5.manusvm.computer",
+      port: 443,
     },
   },
 });
